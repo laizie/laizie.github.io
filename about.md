@@ -2,46 +2,58 @@
 layout: about
 title: About Me
 description: >
-  Third-year Computer Science student at NC State University.
+  Computer science student at NC State. I build things I want to exist.
 hide_description: true
 ---
 
 ## Hi, I'm Laiden
 
-I'm a third-year Computer Science student at **NC State University** with a focus on software engineering and machine learning. I like building things that are useful to me like my iOS workout tracker, a student productivity app, or a custom hardware device that sits on my desk.
+I'm a computer science student at **NC State**. AP and community college credit put me on track to finish my B.S. in three years, in May 2028.
 
-I started coding to solve problems I kept running into, and that curiosity has grown into a genuine love for the computer science. I enjoy working on many different things such as mobile apps, desktop software, embedded systems, and ML experiments.
+I build things I want to exist. Lazee started because my workout log in the Notes app had turned into a mess. PackSeats started because I spent way too long refreshing the course catalog for a class that was full.
+
+Lately it's research code. I wrote the Python app that runs the SuPER Lab's electrolyte mixing station, on hardware I wired myself. I came in with no chemistry background. They hired me anyway.
+
+My favorite part of any project is the stretch after it first works, when I'm fixing edge cases and getting it to the point where someone other than me can use it for a week without messaging me about a bug.
+
+---
+
+## Education
+
+<ol class="lz-timeline">
+<li class="is-current">
+<div class="lz-role"><h3>B.S. Computer Science</h3><time>Expected May 2028</time></div>
+<p class="lz-org">North Carolina State University · Raleigh, NC</p>
+<ul>
+<li>Dean's List, May 2026</li>
+<li>Completed: CSC 116 (Intro to Computing), CSC 216 &amp; 217 (Software Development Fundamentals), CSC 226 (Discrete Math), CSC 230 (C and Software Tools), CSC 316 (Data Structures &amp; Algorithms), CSC 333 (Automata)</li>
+<li>Built PackScheduler in CSC 216/217, a Java course registration system with role-based login that checks user input with a finite state machine, plus its own linked list and queue, tested with JUnit in a Jenkins CI/CD pipeline</li>
+</ul>
+</li>
+</ol>
+
+---
+
+## Experience
+
+{% include experience.html %}
 
 ---
 
 ## Skills
 
-**Languages**
-- Java, C, Python, Swift, TypeScript, JavaScript, C++
-
-**Frameworks & Libraries**
-- SwiftUI, React, Electron, PyTorch, Node.js
-
-**Tools & Environments**
-- Git & GitHub, Xcode, VS Code, Eclipse, Vim, Arduino IDE, CAD
-
-**Concepts**
-- Object-Oriented Design, Data Structures & Algorithms, Machine Learning, Embedded Systems, REST APIs
+<div class="lz-skills">
+<div class="lz-skill"><h3>Languages</h3><ul class="lz-tags"><li class="lz-tag">Java</li><li class="lz-tag">Python</li><li class="lz-tag">C</li><li class="lz-tag">C++</li><li class="lz-tag">Swift</li><li class="lz-tag">TypeScript</li><li class="lz-tag">JavaScript</li><li class="lz-tag">SQL</li></ul></div>
+<div class="lz-skill"><h3>Frameworks</h3><ul class="lz-tags"><li class="lz-tag">SwiftUI</li><li class="lz-tag">React</li><li class="lz-tag">Electron</li><li class="lz-tag">Node.js</li><li class="lz-tag">Flask</li><li class="lz-tag">PySide6</li><li class="lz-tag">JUnit</li><li class="lz-tag">pytest</li></ul></div>
+<div class="lz-skill"><h3>Platforms &amp; Data</h3><ul class="lz-tags"><li class="lz-tag">iOS / watchOS</li><li class="lz-tag">CloudKit</li><li class="lz-tag">SQLite</li><li class="lz-tag">Cloudflare Workers / D1</li><li class="lz-tag">Linux / systemd</li><li class="lz-tag">GitHub Actions</li></ul></div>
+<div class="lz-skill"><h3>Hardware &amp; Tools</h3><ul class="lz-tags"><li class="lz-tag">Arduino</li><li class="lz-tag">Embedded C++</li><li class="lz-tag">KiCad</li><li class="lz-tag">Onshape</li><li class="lz-tag">Git</li><li class="lz-tag">Xcode</li><li class="lz-tag">VS Code</li><li class="lz-tag">Vim</li></ul></div>
+</div>
 
 ---
 
-## Interests
+## What I'm into
 
-- **Software Engineering** — building maintainable software for devices
-- **Machine Learning** — experimenting with PyTorch and ML model design
-- **iOS Development** — shipping and maintaining apps on the App Store
-- **Embedded Systems** — hardware + software projects (Arduino)
-- **3D Modeling** — CAD work in Onshape for physical project enclosures
-
----
-
-## Currently
-
-- Maintaining and improving [Lazee](https://apps.apple.com/us/app/lazee/id6772380948), my iOS strength training tracker on the App Store
-- Building [Studeo](/projects/studeo/), a cross-platform student productivity app
-- Looking for internship/co-op opportunities for Summer 2027
+- **Shipping.** Lazee is on the App Store and Studeo has installers for Mac and Windows. Real users find bugs I never would.
+- **Code that runs on real hardware.** From an Arduino picture frame to a lab's mixing station, I like code that has to deal with the physical world.
+- **Small systems I can trust.** PackSeats runs 24/7 on a free VM with no database. One JSON file and a file lock turned out to be enough.
+- **Design.** I care how my apps look and feel. I also do my own CAD in Onshape.

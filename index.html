@@ -1,134 +1,64 @@
 ---
-layout: page
-title: Contact
-description: Get in touch with Laiden Ziegler.
+layout: landing
+title: Laiden Ziegler
+description: >
+  Computer science student at NC State, finishing in May 2028. Here's what I've built and where
+  I've worked.
+hide_description: true
 ---
 
-<style>
-/* ════ LIGHT (default) ══════════════════════════════════════ */
-.contact-intro  { color:#444 !important; font-size:1rem; line-height:1.65; margin:-.5rem 0 2.5rem; border-left:3px solid #22c55e; padding-left:.85rem; }
-.contact-list   { list-style:none; padding:0; margin:0; border-top:1px solid #e8eaed; }
-.contact-row    { display:flex; align-items:center; gap:1.1rem; padding:1rem .5rem; border-bottom:1px solid #e8eaed; text-decoration:none !important; color:inherit; transition:background .15s ease; border-radius:6px; }
-a.contact-row:hover { background:#f7f8fa; }
-.contact-icon-wrap  { width:40px; height:40px; border-radius:9px; border:1px solid #e0e3e8; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-.contact-icon-wrap svg { width:18px; height:18px; display:block; }
-.contact-text   { display:flex; flex-direction:column; gap:.15rem; min-width:0; }
-.contact-label  { font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#888 !important; }
-.contact-value  { font-size:.95rem; font-weight:600; color:#111 !important; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.contact-arrow  { margin-left:auto; color:#aaa !important; flex-shrink:0; font-size:1rem; padding-right:.25rem; }
+<section class="lz-hero">
+  <span class="lz-status"><span class="lz-dot lz-dot--pulse"></span>Looking for Summer 2027 internships</span>
+  <h1>Hi, I'm <span class="lz-hl">Laiden</span>.</h1>
+  <p class="lz-lede">
+    I'm a computer science student at NC State, finishing my B.S. in May 2028. Most of my projects
+    started as an annoyance, like logging workouts in my Notes app or refreshing the course catalog
+    for an hour because a class I needed was full and I was hoping someone would drop it.
+    So I built the fix. Then I kept going until other people could use it too.
+  </p>
+  <div class="lz-btns">
+    <a class="lz-btn lz-btn--primary" href="{{ '/projects/' | relative_url }}">See my projects {% include icon.html name="arrow" %}</a>
+    <a class="lz-btn" href="{{ '/resume/' | relative_url }}">{% include icon.html name="file" %}Resume</a>
+    <a class="lz-btn no-mark-external" href="https://github.com/laizie" target="_blank" rel="noopener">{% include icon.html name="github" %}GitHub</a>
+  </div>
 
-/* ════ DARK — OS preference ════════════════════════════════ */
-@media (prefers-color-scheme: dark) {
-  .contact-list  { border-top-color:rgba(255,255,255,.08); }
-  .contact-row   { border-bottom-color:rgba(255,255,255,.08); }
-  a.contact-row:hover { background:rgba(255,255,255,.04); }
-  .contact-icon-wrap  { border-color:rgba(255,255,255,.1); }
-  .contact-intro { color:rgba(255,255,255,.5)  !important; }
-  .contact-label { color:rgba(255,255,255,.35) !important; }
-  .contact-value { color:#e2e8f0               !important; }
-  .contact-arrow { color:rgba(255,255,255,.3)  !important; }
-}
+  <div class="lz-stats">
+    <div class="lz-stat"><b>3</b><span>projects shipped and still running</span></div>
+    <div class="lz-stat"><b>30+</b><span>Lazee users on the App Store</span></div>
+    <div class="lz-stat"><b>Research</b><span>SuPER Lab, NC State</span></div>
+    <div class="lz-stat"><b>2028</b><span>B.S. CS, in three years</span></div>
+  </div>
+</section>
 
-/* ════ DARK — explicit toggle ══════════════════════════════ */
-body.dark-mode .contact-list  { border-top-color:rgba(255,255,255,.08); }
-body.dark-mode .contact-row   { border-bottom-color:rgba(255,255,255,.08); }
-body.dark-mode a.contact-row:hover { background:rgba(255,255,255,.04); }
-body.dark-mode .contact-icon-wrap  { border-color:rgba(255,255,255,.1); }
-body.dark-mode .contact-intro { color:rgba(255,255,255,.5)  !important; }
-body.dark-mode .contact-label { color:rgba(255,255,255,.35) !important; }
-body.dark-mode .contact-value { color:#e2e8f0               !important; }
-body.dark-mode .contact-arrow { color:rgba(255,255,255,.3)  !important; }
+<section class="lz-section">
+  <h2 class="lz-h2">Right now</h2>
+  <ul class="lz-now">
+    <li><span class="lz-now-k">Research</span><span class="lz-now-v">I wrote the Python app that runs the <strong>SuPER Lab's electrolyte mixing station</strong>. It's in full use in the lab.</span></li>
+    <li><span class="lz-now-k">Building</span><span class="lz-now-v"><strong>FluidSim2d</strong>, a water simulation for a round pocket watch. The PCB is designed. Parts aren't here yet.</span></li>
+    <li><span class="lz-now-k">Maintaining</span><span class="lz-now-v"><strong>Lazee</strong> and <strong>Studeo</strong>. Studeo is on v1.6.</span></li>
+    <li><span class="lz-now-k">School</span><span class="lz-now-v">Just finished <strong>CSC 316</strong> (Data Structures &amp; Algorithms) and <strong>CSC 333</strong> (Automata). The C course, CSC 230, is done too.</span></li>
+  </ul>
+</section>
 
-/* ════ LIGHT override — OS dark but user chose light ═══════ */
-body.light-mode .contact-list  { border-top-color:#e8eaed; }
-body.light-mode .contact-row   { border-bottom-color:#e8eaed; }
-body.light-mode a.contact-row:hover { background:#f7f8fa; }
-body.light-mode .contact-icon-wrap  { border-color:#e0e3e8; }
-body.light-mode .contact-intro { color:#444   !important; }
-body.light-mode .contact-label { color:#888   !important; }
-body.light-mode .contact-value { color:#111   !important; }
-body.light-mode .contact-arrow { color:#aaa   !important; }
-</style>
+<section class="lz-section">
+  <h2 class="lz-h2">Selected work <a class="lz-more" href="{{ '/projects/' | relative_url }}">All projects →</a></h2>
+  <div class="lz-grid lz-grid--2">
+    {%- assign featured = site.data.projects | where: "featured", true -%}
+    {%- for p in featured -%}
+      {%- if forloop.first -%}{% include project-card.html p=p wide=true %}{%- else -%}{% include project-card.html p=p %}{%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
 
-<p class="contact-intro">
-  Feel free to reach out whether it's about a project, an opportunity, or just to connect.
-</p>
+<section class="lz-section">
+  <h2 class="lz-h2">Experience <a class="lz-more" href="{{ '/resume/' | relative_url }}">Full resume →</a></h2>
+  {% include experience.html %}
+</section>
 
-<ul class="contact-list">
-
-  <li>
-    <a class="contact-row" href="mailto:laiziemail@gmail.com">
-      <div class="contact-icon-wrap" style="background:rgba(239,68,68,.08);">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="4" width="20" height="16" rx="2"/>
-          <polyline points="2,4 12,13 22,4"/>
-        </svg>
-      </div>
-      <div class="contact-text">
-        <span class="contact-label">Email</span>
-        <span class="contact-value">laiziemail@gmail.com</span>
-      </div>
-      <span class="contact-arrow">›</span>
-    </a>
-  </li>
-
-  <li>
-    <a class="contact-row" href="https://www.linkedin.com/in/laiden-ziegler/" target="_blank">
-      <div class="contact-icon-wrap" style="background:rgba(10,102,194,.08);">
-        <svg viewBox="0 0 24 24" fill="#0a66c2">
-          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-        </svg>
-      </div>
-      <div class="contact-text">
-        <span class="contact-label">LinkedIn</span>
-        <span class="contact-value">laiden-ziegler</span>
-      </div>
-      <span class="contact-arrow">›</span>
-    </a>
-  </li>
-
-  <li>
-    <a class="contact-row" href="https://github.com/laizie" target="_blank">
-      <div class="contact-icon-wrap" style="background:rgba(99,102,241,.08);">
-        <svg viewBox="0 0 24 24" fill="currentColor" style="color:#6366f1;">
-          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-        </svg>
-      </div>
-      <div class="contact-text">
-        <span class="contact-label">GitHub</span>
-        <span class="contact-value">laizie</span>
-      </div>
-      <span class="contact-arrow">›</span>
-    </a>
-  </li>
-
-  <li>
-    <div class="contact-row" style="cursor:default;">
-      <div class="contact-icon-wrap" style="background:rgba(34,197,94,.08);">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2z"/>
-        </svg>
-      </div>
-      <div class="contact-text">
-        <span class="contact-label">Phone</span>
-        <span class="contact-value">(704) 534-2184</span>
-      </div>
-    </div>
-  </li>
-
-  <li>
-    <a class="contact-row" href="https://apps.apple.com/us/app/lazee/id6772380948" target="_blank">
-      <div class="contact-icon-wrap" style="background:rgba(0,0,0,.05);">
-        <svg viewBox="0 0 24 24" fill="currentColor" style="color:#555;">
-          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-        </svg>
-      </div>
-      <div class="contact-text">
-        <span class="contact-label">App Store</span>
-        <span class="contact-value">Lazee — Workout Tracker</span>
-      </div>
-      <span class="contact-arrow">›</span>
-    </a>
-  </li>
-
-</ul>
+<section class="lz-section">
+  <div class="lz-callout">
+    <p>I'm looking for a software engineering internship for summer 2027. Email is the fastest way
+    to reach me: <a href="mailto:laiziemail@gmail.com">laiziemail@gmail.com</a>. Everything else is on the
+    <a href="{{ '/contact/' | relative_url }}">contact page</a>.</p>
+  </div>
+</section>

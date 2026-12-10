@@ -25,7 +25,7 @@ title:                 Laiden Ziegler
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description:           
-  "**NC State Student**\nAspiring Software Engineer & Data Scientist"
+  "**CS @ NC State**\nBuilding apps and hardware"
 
 # A shorter description for the sidebar.
 tagline:               
@@ -45,33 +45,29 @@ author:
   email:               laiziemail@gmail.com
   social:
    github:             laizie
+   linkedin:           laiden-ziegler
+   email:              laiziemail@gmail.com
    
   # # Used by `jekyll-seo-tag`:
   # twitter:             <username>
 
 # Add links to the sidebar.
 menu:
-  - title:             About Me
-    url:               /about/
   - title:             Projects
     url:               /projects/
+  - title:             About Me
+    url:               /about/
   - title:             Resume
     url:               /resume/
   - title:             Contact
-    url:               /
+    url:               /contact/
 
 # Add links to the footer.
 # Typically you'll want to link to your cookie- or privacy policy (if appliable), etc..
-legal:
-  - title:             LICENSE
-    url:               /LICENSE/
-  - title:             NOTICE
-    url:               /NOTICE/
-  - title:             CHANGELOG
-    url:               /CHANGELOG/
+legal:                 []
 
 # This text will appear in a `<small>` tag in the footer of every page.
-copyright:             © 2024. All rights reserved.
+copyright:             © 2026 Laiden Ziegler
 
 # Format of the permalinks
 permalink:             /:categories/:year-:month-:day-:title/
@@ -97,7 +93,7 @@ remote_theme: hydecorp/hydejack@v9
  
 # Sidebar image and theme color of the site.
 accent_image:          none
-accent_color:          rgb(32,32,32)
+accent_color:          rgb(22,163,74)
 
 # This is used for the `theme-color` meta tag,
 # which changes the background color of the browser UI in certain browsers.
@@ -319,6 +315,10 @@ exclude:
   - functions
   - example
   - docs
+  - README.md
+  - CHANGELOG.md
+  - NOTICE.md
+  - scripts
 include:
   - _routes.json
   - .well-known

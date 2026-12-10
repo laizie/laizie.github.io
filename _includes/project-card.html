@@ -1,0 +1,29 @@
+{%- assign p = include.p -%}
+<article class="lz-card{% if include.wide %} lz-card--wide{% endif %}" style="--c:{{ p.color }}" data-category="{{ p.category }}">
+<div class="lz-card-media{% if p.media.type == 'contain' %} lz-card-media--contain{% elsif p.media.type == 'phones' %} lz-card-media--phones{% elsif p.media.type == 'art' %} lz-card-media--art{% endif %}"{% if p.media.type == 'contain' %} style="background:#0b1215"{% endif %}>
+{%- if p.media.type == 'phones' -%}
+{%- for s in p.media.srcs -%}<img src="{{ s | relative_url }}" alt="{% if forloop.first %}{{ p.media.alt }}{% endif %}" loading="lazy" decoding="async" width="300" height="649">{%- endfor -%}
+{%- elsif p.media.type == 'art' -%}
+{% include icon.html name=p.media.icon %}
+{%- else -%}
+<img src="{{ p.media.src | relative_url }}" alt="{{ p.media.alt }}" loading="lazy" decoding="async">
+{%- endif -%}
+</div>
+<div class="lz-card-body">
+<div class="lz-card-head">
+<h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+<span class="lz-pill lz-pill--{{ p.status }}">{{ p.status_label }}</span>
+</div>
+<p class="lz-card-meta">{{ p.dates }}</p>
+<p class="lz-card-desc">{{ p.summary | strip }}</p>
+<ul class="lz-tags">{% for t in p.tags %}<li class="lz-tag">{{ t }}</li>{% endfor %}</ul>
+<div class="lz-card-foot">
+<div class="lz-btns">
+{%- for l in p.links -%}
+<a class="lz-btn lz-btn--sm no-mark-external{% if l.primary %} lz-btn--primary{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener">{% include icon.html name=l.icon %}{{ l.label }}</a>
+{%- endfor -%}
+</div>
+<span class="lz-readmore">Read more →</span>
+</div>
+</div>
+</article>

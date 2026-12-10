@@ -1,30 +1,28 @@
 ---
 layout: page
 title: Conway's Game of Life
-caption: Conway's Game of Life in Java — a learning project for Swing GUIs and OOP
+caption: Conway's Game of Life in Java, a learning project for Swing GUIs and OOP
 description: >
-  Conway's Game of Life implemented in Java with a Swing GUI. Built as a learning project
-  to get hands-on with Java windowing and object-oriented design.
+  Conway's Game of Life in Java with a Swing GUI, built to learn Java windows and
+  object-oriented design.
 date: 2026-01-07
 image:
-  path: /assets/img/logo.png
+  path: /assets/img/projects/game-of-life.gif
   alt: Conway's Game of Life
 links:
   - title: GitHub
     url: https://github.com/laizie/laizie-GameOfLife
 ---
 
-**Jan 2026 &nbsp;·&nbsp; Completed**
+{% include project-meta.html id="game-of-life" %}
 
-<p style="text-align:center;">
-  <img src="/assets/img/projects/game-of-life.gif" alt="Conway's Game of Life running"
-       style="width:480px;max-width:100%;height:auto;border-radius:10px;
-              border:1px solid #d0d5dd;box-shadow:0 8px 24px rgba(0,0,0,.14);" />
-</p>
+<figure class="lz-figure">
+  <img src="/assets/img/projects/game-of-life.gif" alt="Conway's Game of Life running" width="418" height="286" loading="lazy">
+</figure>
 
-This was one of my first personal projects, something that I did not think was too difficult but still allow me to learn new things in the java area. However, I was mistaken, this was actually quite a challenge as I had to fully learn Java Swing to even get started it felt like. But eventually, I figured it out and made it happen.
+This was one of my first personal projects. I didn't think it would be too hard, but figured it would still teach me something new in Java. I was wrong about the first part. It felt like I had to learn all of Java Swing just to get started. Eventually I figured it out and made it happen.
 
-A Java implementation of [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life), the classic cellular automaton where simple birth-and-death rules produce surprisingly complex patterns. I built it to get hands on with Java GUI and windows (Swing) and to practice structuring a program with object-oriented design.
+It's a Java version of [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life), the classic cellular automaton where simple birth-and-death rules produce surprisingly complex patterns. I built it to get hands-on with Java windows (Swing) and to practice structuring a program with object-oriented design.
 
 ## What it does
 
@@ -34,10 +32,10 @@ A Java implementation of [Conway's Game of Life](https://en.wikipedia.org/wiki/C
 
 ## Tech
 
-- **Java** — core language
-- **Swing / AWT** — `JFrame`, `Timer`, and key handling for the windowed GUI
-- **OOP** — split into `Game`, `Grid`, and `Controller` classes to keep state, rules, and input separate
+- **Java:** core language
+- **Swing / AWT:** a `JFrame` window, with a `Timer` driving each generation and key handling for input
+- **OOP:** a `Game` loop on top of a `Grid` model, with input handled in its own `Controller` class
 
 ## What I learned
 
-This was a focused exercise in two things I wanted to get more comfortable with: building a real windowed GUI in Java with Swing, and structuring code cleanly with object-oriented design rather than cramming everything into one file. Splitting the simulation into a grid model, a game loop, and a controller made the rules easy to reason about and the input easy to extend.
+Two things. The first was building a real windowed GUI in Java with Swing, which took most of the time. The second was structure. I didn't want everything crammed into one file, so the grid holds the state and the controller owns the keyboard, which means the rules never have to know where input comes from and adding a new control doesn't touch them at all.

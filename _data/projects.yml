@@ -1,0 +1,151 @@
+# Single source of truth for the project cards on the home and projects pages.
+# Each project's long-form write-up lives in _projects/<id>.md.
+#
+# status:   live | wip | done | client
+# category: apps | tools | hardware | learning   (drives the filter chips)
+# media:    image (screenshot, cropped) | contain (shown whole) | phones (three phone shots) | art (icon on a tint)
+
+- id: lazee
+  title: Lazee
+  url: /projects/lazee/
+  status: live
+  status_label: On the App Store
+  dates: Nov 2025 – Present
+  color: "#16a34a"
+  category: apps
+  featured: true
+  summary: >
+    An iOS strength training tracker I built alone and put on the App Store. It has 30+ users.
+    You log sets fast, check your progress in Insights, compare lifts with friends, and can train
+    together live with people at your gym. There's an Apple Watch app too.
+  tags: [Swift, SwiftUI, CloudKit, watchOS]
+  media:
+    type: phones
+    srcs:
+      - /assets/img/projects/thumbs/lazee-home.jpg
+      - /assets/img/projects/thumbs/lazee-active.jpg
+      - /assets/img/projects/thumbs/lazee-progress.jpg
+    alt: Lazee home, active workout, and progress screens
+  links:
+    - { label: App Store, url: "https://apps.apple.com/us/app/lazee/id6772380948", icon: apple, primary: true }
+
+- id: studeo
+  title: Studeo
+  url: /projects/studeo/
+  status: live
+  status_label: v1.6 released
+  dates: May 2026 – Present
+  color: "#d97706"
+  category: apps
+  featured: true
+  summary: >
+    A desktop app for college classes, on Mac and Windows. Paste in a syllabus and it pulls out
+    every due date for you to confirm. It also keeps notes per course and has a full screen Focus
+    Mode for studying. No account, no cloud.
+  tags: [Electron, React, TypeScript, SQLite]
+  media:
+    type: image
+    src: /assets/img/projects/thumbs/studeo-study.jpg
+    alt: Studeo Focus Mode with a timer and music controls
+  links:
+    - { label: Download, url: "https://github.com/laizie/Studeo/releases/latest", icon: download, primary: true }
+    - { label: GitHub, url: "https://github.com/laizie/Studeo", icon: github }
+
+- id: packseats
+  title: PackSeats
+  url: /projects/packseats/
+  status: live
+  status_label: Running 24/7
+  dates: Jul 2026 – Present
+  color: "#cc0000"
+  category: tools
+  featured: true
+  summary: >
+    Pings my phone the second a seat opens in a full NC State class. There's a schedule planner
+    that knows which sections fit around my other classes, plus an invite-only Telegram bot so
+    friends can use it. It runs on a free VM. Cost: $0.
+  tags: [Python, Flask, systemd, Telegram]
+  media:
+    type: image
+    src: /assets/img/projects/thumbs/packseats-planner.jpg
+    alt: PackSeats planner with a weekly grid and a conflict-aware class search
+  links:
+    - { label: GitHub, url: "https://github.com/laizie/packseats", icon: github }
+
+- id: fluidsim2d
+  title: FluidSim2d
+  url: /projects/fluidsim2d/
+  status: wip
+  status_label: In progress
+  dates: Jun 2026 – Present
+  color: "#0891b2"
+  category: hardware
+  featured: true
+  summary: >
+    A real-time FLIP water simulation for a 2 inch round pocket watch. I wrote the solver from
+    scratch in JavaScript and I'm porting it to C++ for the watch's microcontroller. The custom
+    PCB is designed. Parts aren't here yet.
+  tags: [JavaScript, C++, RA4M1, KiCad]
+  media:
+    type: contain
+    src: /assets/img/projects/fluidsim2d.gif
+    alt: Simulated water sloshing around a round display
+  links:
+    - { label: GitHub, url: "https://github.com/laizie/FluidSim2d", icon: github }
+
+- id: alycepmu
+  title: Alyce Leonard PMU
+  url: /projects/alycepmu/
+  status: client
+  status_label: Client work
+  dates: Apr 2025 – Oct 2026
+  color: "#db2777"
+  category: tools
+  featured: true
+  summary: >
+    Paid client work for a permanent makeup studio. I rebuilt her 13-page site from scratch, then
+    wrote a small CMS on Cloudflare so she can post to her blog and update her gallery without me.
+  tags: [JavaScript, Cloudflare Pages, D1, Workers]
+  media:
+    type: art
+    icon: globe
+  links:
+    - { label: Live site, url: "https://alycepmu.com", icon: external }
+
+- id: day-counter
+  title: Day Counter Picture Frame
+  url: /projects/day-counter/
+  status: done
+  status_label: Completed
+  dates: Nov 2025 – Feb 2026
+  color: "#6366f1"
+  category: hardware
+  summary: >
+    A picture frame that counts the days since a start date. I designed the enclosure in Onshape
+    and 3D printed it. A real-time clock bumps the count at midnight, and EEPROM keeps it from
+    resetting when the power goes out.
+  tags: [Arduino, C++, Onshape, 3D Printing]
+  media:
+    type: art
+    icon: calendar
+  links:
+    - { label: GitHub, url: "https://github.com/laizie/Digital-Day-Counter-Picture-Frame", icon: github }
+
+- id: game-of-life
+  title: Conway's Game of Life
+  url: /projects/game-of-life/
+  status: done
+  status_label: Completed
+  dates: Jan 2026
+  color: "#e11d48"
+  category: learning
+  summary: >
+    Conway's Game of Life in Java with a Swing window. One of my first personal projects. I built
+    it to learn Java GUIs and how to split a program into classes that each own one job.
+  tags: [Java, Swing, OOP]
+  media:
+    type: image
+    src: /assets/img/projects/game-of-life.gif
+    alt: Game of Life cells evolving on a grid
+  links:
+    - { label: GitHub, url: "https://github.com/laizie/laizie-GameOfLife", icon: github }

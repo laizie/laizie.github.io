@@ -1,3 +1,55 @@
+<!-- Project filter chips (/projects/). Delegated on document so it keeps working
+     after Hydejack swaps pages in without a full reload. -->
+<script>
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.lz-filter');
+    if (!btn) return;
+    var group = btn.closest('.lz-filters');
+    var f = btn.getAttribute('data-filter');
+    group.querySelectorAll('.lz-filter').forEach(function (b) {
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    document.querySelectorAll('#lz-projects .lz-card').forEach(function (card) {
+      card.hidden = f !== 'all' && card.getAttribute('data-category') !== f;
+    });
+  });
+</script>
+
+<!-- Copy-address button (/contact/). Reads the address from the page's mailto
+     link at click time, so it still works if Cloudflare rewrites the email. -->
+<script>
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.lz-copy');
+    if (!btn) return;
+    var link = (btn.closest('section') || document).querySelector('a[href^="mailto:"]');
+    if (!link) return;
+    var addr = decodeURIComponent(link.getAttribute('href').replace(/^mailto:/, '').split('?')[0]);
+    function done() {
+      btn.classList.add('is-copied');
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () { btn.classList.remove('is-copied'); }, 1800);
+    }
+    // Older or locked-down browsers: copy through a hidden field, and if even
+    // that is blocked, select the address so Cmd/Ctrl+C works.
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = addr; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) {}
+      document.body.removeChild(ta);
+      if (ok) return done();
+      var r = document.createRange(); r.selectNodeContents(link);
+      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(addr).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+</script>
+
 <!--
 Code for integrating CloudFlare's email protection with Hydejack's single page app loading.
 -->

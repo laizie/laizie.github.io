@@ -5,9 +5,8 @@ author1:
   email:             laiziemail@gmail.com
 
   about:             |
-    Third-year Computer Science student at NC State University with a passion for
-    software engineering and machine learning. I build things that I actually want to use —
-    from iOS apps on the App Store to embedded hardware projects.
+    Computer science student at NC State and undergraduate research assistant in the
+    SuPER Lab. I build things I want to exist. One of them has 30+ users on the App Store.
 
   picture:
     path:            /assets/img/logo.png
@@ -17,4 +16,5 @@ author1:
 
   social:
     github:          laizie
+    linkedin:        laiden-ziegler
     email:           laiziemail@gmail.com

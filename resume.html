@@ -1,0 +1,50 @@
+---
+layout: page
+title: Resume
+permalink: /resume/
+description: >
+  Everything on one page. Read it here or grab the PDF.
+---
+{%- assign r = site.data.resume -%}
+
+<div class="lz-resume-bar">
+  <p class="lz-resume-bar__meta">{% include icon.html name="file" %}<span>One-page PDF · updated {{ r.updated }}</span></p>
+  <div class="lz-btns">
+    <a class="lz-btn lz-btn--primary no-push-state no-mark-external" href="/assets/resume.pdf" download="Laiden-Ziegler-Resume.pdf">{% include icon.html name="download" %}Download PDF</a>
+    <a class="lz-btn no-push-state no-mark-external" href="/assets/resume.pdf" target="_blank" rel="noopener">{% include icon.html name="external" %}Open PDF</a>
+  </div>
+</div>
+
+<div class="lz-resume">
+  {%- for s in r.sections %}
+  <section class="lz-resume__section">
+    <h2 class="lz-resume__h">{{ s.title | escape }}</h2>
+    {%- for e in s.entries %}
+    <div class="lz-resume__entry">
+      <div class="lz-resume__head">
+        <h3 class="lz-resume__title">
+          {%- if e.url -%}<a href="{{ e.url | relative_url }}">{{ e.title | escape }}</a>{%- else -%}{{ e.title | escape }}{%- endif -%}
+        </h3>
+        {%- if e.dates %}<span class="lz-resume__when">{% if e.meta %}<span class="lz-resume__where">{{ e.meta | escape }} · </span>{% endif %}{{ e.dates | escape }}</span>{% endif %}
+      </div>
+      {%- if e.subtitle %}<p class="lz-resume__sub">{{ e.subtitle | escape }}</p>{% endif %}
+      {%- if e.bullets.size > 0 %}
+      <ul class="lz-resume__list">
+        {%- for b in e.bullets %}
+        <li>{{ b }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+    {%- if s.groups %}
+    <dl class="lz-resume__skills">
+      {%- for g in s.groups %}
+      <dt>{{ g.label | escape }}</dt>
+      <dd><ul class="lz-tags">{% for i in g.items %}<li class="lz-tag">{{ i | escape }}</li>{% endfor %}</ul></dd>
+      {%- endfor %}
+    </dl>
+    {%- endif %}
+  </section>
+  {%- endfor %}
+</div>

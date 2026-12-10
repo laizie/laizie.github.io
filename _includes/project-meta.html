@@ -1,0 +1,12 @@
+{%- comment -%} Header strip for a project page: dates, status, links. Pulls from _data/projects.yml.
+Usage: {% include project-meta.html id="lazee" %} {%- endcomment -%}
+{%- assign p = site.data.projects | where: "id", include.id | first -%}
+<div class="lz-meta">
+<time>{{ p.dates }}</time>
+<span class="lz-pill lz-pill--{{ p.status }}">{{ p.status_label }}</span>
+<div class="lz-btns">
+{%- for l in p.links -%}
+<a class="lz-btn lz-btn--sm no-mark-external{% if l.primary %} lz-btn--primary{% endif %}" href="{{ l.url }}" target="_blank" rel="noopener">{% include icon.html name=l.icon %}{{ l.label }}</a>
+{%- endfor -%}
+</div>
+</div>
