@@ -120,7 +120,7 @@ body.dark-mode { @include lz-pill-dark; }
   padding: .3rem .8rem .3rem .7rem; border-radius: 999px; margin-bottom: 1.4rem;
 }
 .lz-hero h1 {
-  font-size: clamp(2rem, 1.3rem + 2.6vw, 2.9rem) !important; line-height: 1.12 !important;
+  font-size: #{"clamp(2rem, 1.3rem + 2.6vw, 2.9rem)"} !important; line-height: 1.12 !important;
   letter-spacing: -.025em; margin: 0 0 1.1rem !important; color: var(--lz-ink); font-weight: 800;
 }
 .lz-hero h1 .lz-hl { color: var(--lz-accent); }
@@ -178,7 +178,7 @@ body.dark-mode { @include lz-pill-dark; }
 .lz-card:focus-within { outline: 2px solid var(--c); outline-offset: 2px; }
 
 .lz-card-media {
-  position: relative; aspect-ratio: 16 / 9; overflow: hidden; margin: 0;
+  position: relative; aspect-ratio: #{"16 / 9"}; overflow: hidden; margin: 0;
   background: color-mix(in srgb, var(--c) 12%, var(--lz-surface-2));
   border-bottom: 1px solid var(--lz-line);
 }
@@ -221,7 +221,7 @@ body.dark-mode { @include lz-pill-dark; }
 .lz-card:hover .lz-readmore { color: var(--c); }
 
 // Featured (wide) card
-.lz-card--wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+.lz-card--wide { grid-column: #{"1 / -1"}; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
 .lz-card--wide .lz-card-media { aspect-ratio: auto; min-height: 15rem; border-bottom: 0; border-right: 1px solid var(--lz-line); }
 .lz-grid--projects .lz-card--wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .lz-grid--projects .lz-card--wide .lz-card-body { padding: 1.5rem 1.75rem; justify-content: center; }
@@ -231,7 +231,7 @@ body.dark-mode { @include lz-pill-dark; }
 // the same with the sidebar open or closed.
 @container (max-width: 38rem) {
   .lz-card--wide, .lz-grid--projects .lz-card--wide { display: flex; }
-  .lz-card--wide .lz-card-media { aspect-ratio: 16 / 9; min-height: 0; border-right: 0; border-bottom: 1px solid var(--lz-line); }
+  .lz-card--wide .lz-card-media { aspect-ratio: #{"16 / 9"}; min-height: 0; border-right: 0; border-bottom: 1px solid var(--lz-line); }
   .lz-grid--projects .lz-card--wide .lz-card-body { padding: 1.1rem 1.2rem 1.15rem; }
 }
 
@@ -298,7 +298,7 @@ body.dark-mode { @include lz-pill-dark; }
 // Contact page: email first, everything else in a 2×2 grid
 .lz-reach {
   border: 1px solid var(--lz-line); border-radius: 16px; background: var(--lz-surface);
-  padding: clamp(1.25rem, 4vw, 2.25rem); box-shadow: var(--lz-shadow); margin: 0 0 1.25rem;
+  padding: #{"clamp(1.25rem, 4vw, 2.25rem)"}; box-shadow: var(--lz-shadow); margin: 0 0 1.25rem;
   .lz-status { margin-bottom: 1.5rem; }
 }
 .lz-reach__label {
@@ -307,7 +307,7 @@ body.dark-mode { @include lz-pill-dark; }
 }
 .lz-reach__addr {
   margin: 0 0 1.35rem; font-weight: 700; line-height: 1.15; letter-spacing: -.01em;
-  font-size: clamp(1.35rem, .9rem + 2.4vw, 2.1rem); overflow-wrap: anywhere;
+  font-size: #{"clamp(1.35rem, .9rem + 2.4vw, 2.1rem)"}; overflow-wrap: anywhere;
   a, a:visited { color: var(--lz-ink) !important; }
   a:hover { color: var(--lz-accent-ink) !important; }
 }
@@ -377,7 +377,7 @@ button.lz-btn:hover { transform: translateY(-1px); box-shadow: var(--lz-shadow);
 // The resume itself, as real text: one sheet, sections ruled like the PDF
 .lz-resume {
   border: 1px solid var(--lz-line); border-radius: 14px; background: var(--lz-surface);
-  padding: clamp(1.1rem, 3.5vw, 2.25rem) clamp(1.1rem, 4vw, 2.75rem);
+  padding: #{"clamp(1.1rem, 3.5vw, 2.25rem) clamp(1.1rem, 4vw, 2.75rem)"};
   box-shadow: var(--lz-shadow);
 }
 .lz-resume__section + .lz-resume__section { margin-top: 1.75rem; }
